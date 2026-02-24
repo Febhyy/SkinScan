@@ -1,0 +1,154 @@
+.artikel-title {
+  text-align: center;
+  margin-bottom: 24px;
+  font-weight: bold;
+  color: orange;
+  font-size: 2rem; /* Atur ukuran font jika diperlukan */
+}
+
+.artikel-title-text {
+  text-align: left; /* Atur agar rata kiri */
+  color: black; /* Warna hitam */
+}
+
+.artikel-searchField {
+  flex-grow: 1;
+  margin-right: 10px;
+  width: 60%; /* Atur lebar input pencarian */
+}
+
+.artikel-categoryButton {
+  background-color: #FF6F61 !important;
+  color: white !important;
+  border-radius: 20px;
+  padding: 5px 10px;
+  text-transform: none;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.artikel-categoryButton:hover {
+  background-color: #FFC1A1 !important;
+  transform: translateY(-3px) !important;
+}
+
+.artikel-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Pastikan ada 3 kolom */
+  gap: 20px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 20px;
+}
+
+.artikel-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.artikel-card:hover {
+  transform: scale(1.05); /* Efek membesar saat hover */
+}
+
+.artikel-image {
+  object-fit: cover;
+}
+
+.artikel-readMoreButton {
+  background-color: #FF6F61 !important;
+  color: white !important;
+  border-radius: 20px;
+  padding: 5px 10px;
+  text-transform: none;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.artikel-readMoreButton:hover {
+  background-color: #FFC1A1 !important;
+  transform: translateY(-3px) !important;
+}
+
+.artikel-navButton {
+  background-color: #FF6F61 !important;
+  color: white !important;
+  border-radius: 20px;
+  padding: 5px 10px;
+  text-transform: none;
+  font-weight: bold;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.artikel-navButton:disabled {
+  background-color: #FF6F61 !important;
+  opacity: 0.5;
+}
+
+.artikel-navButton:hover:not(:disabled) {
+  background-color: #FFC1A1 !important;
+  transform: translateY(-3px);
+}
+
+.artikel-loadingContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 300px;
+}
+
+.artikel-circularProgress {
+  color: #FF6F61 !important;
+}
+
+.artikel-search-container {
+  display: flex;
+  justify-content: space-between; /* Mengatur pencarian ke kiri dan tombol ke kanan */
+  align-items: center;
+  width: 100%;
+  max-width: 900px;
+}
+
+.artikel-category-buttons {
+  display: flex;
+  gap: 10px; /* Mengatur jarak antar tombol */
+}
+
+.loading-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.loading-image {
+  width: 50px;
+  height: 50px;
+  margin: 5px;
+}
+
+.search-icon {
+  margin-left: -30px;
+  font-size: 1.5rem;
+  color: #777;
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  flex-grow: 1;
+}
+
+.artikel-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+}

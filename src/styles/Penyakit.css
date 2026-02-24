@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+body {
+  background-color: #FF6F61; /* Background color untuk halaman Penyakit */
+  font-family: 'Montserrat', sans-serif; /* Mengatur font menjadi Montserrat */
+}
+
+.penyakit-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px;
+  background-color: #FF6F61;
+  width: 100%;
+  height: 100vh;
+  box-sizing: border-box;
+  margin-top: 50px; /* Tambahkan margin-top untuk menggeser konten ke bawah */
+}
+
+.penyakit-title {
+  font-weight: bold;
+  color: #FFFFFF;
+  margin-bottom: 8px;
+  text-align: center;
+  font-size: 32px;
+  text-transform: uppercase; /* Huruf kapital semua */
+}
+
+.penyakit-subtitle {
+  font-weight: 400;
+  color: #ffffff;
+  margin-bottom: 32px;
+  text-align: center;
+  font-size: 18px;
+  max-width: 900px; /* Atur lebar maksimal untuk subjudul */
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px; /* Perbesar ukuran maksimal kontainer */
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 1.25rem;
+  transition: all 200ms;
+  margin-top: 50px; /* Tambahkan margin-top untuk menggeser card ke bawah */
+}
+
+.card {
+  flex: 1;
+  height: 100%;
+  cursor: pointer;
+  position: relative;
+  transition: transform 0.1s ease-in-out; /* Percepat animasi smooth */
+}
+
+.card:hover {
+  transform: scale(1.05); /* Efek membesar saat hover */
+}
+
+.card > img {
+  display: block;
+  max-width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.penyakit-descriptionOverlay {
+  position: absolute;
+  bottom: 0; /* Ubah ke bottom untuk menempatkan overlay di bawah */
+  left: 0;
+  width: 100%;
+  background-color: #fd4c24;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 1; /* Set initial opacity to 1 */
+  padding: 16px; /* Tambahkan padding untuk memberi ruang */
+  box-sizing: border-box;
+}
+
+.penyakit-imageTitle {
+  font-size: 24px;
+  font-weight: bolder; /* Buat tulisan lebih tebal */
+  text-transform: uppercase; /* Huruf kapital semua */
+  margin-bottom: 16px;
+}
+
+.penyakit-descriptionContainer {
+  text-align: left;
+  color: white;
+}
+
+.penyakit-description {
+  margin-top: 8px;
+  font-weight: bold; /* Menambahkan ketebalan pada deskripsi penyakit */
+}

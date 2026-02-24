@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+.Container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 16px;
+  background: linear-gradient(to bottom, #FFC1A1, #FF6F61);
+  min-height: 100vh;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.UploadBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #FFE3D6;
+  padding: 32px;
+  border-radius: 16px;
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 600px;
+  margin-top: 32px;
+}
+
+.UploadInput {
+  margin-bottom: 20px;
+}
+
+.ImagePreview {
+  width: 200px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.UploadButton {
+  background-color: #FF6F61;
+  color: #fff;
+  margin-top: 16px;
+}
+
+.UploadButton:hover {
+  background-color: #ff3d33;
+}
+
+.ErrorText {
+  color: #f44336;
+  margin-top: 16px;
+}
+
+.PredictionBox {
+  margin-top: 32px;
+}
+
+.PredictionTitle {
+  font-weight: bold;
+  margin-top: 30px;
+}

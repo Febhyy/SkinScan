@@ -1,0 +1,137 @@
+/* Mengatur tinggi elemen ke 100vh agar sesuai dengan tinggi layar penuh, 
+   menggunakan flexbox untuk pusatkan konten secara horizontal dan vertikal, 
+   memberi jarak antar elemen sebesar 16px, 
+   menerapkan background dengan gradasi warna, 
+   menambahkan padding dan mengatur font keluarga */
+   .custom-box {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    background: linear-gradient(to bottom, #FF6F61, #FFC1A1);
+    padding: 32px;
+    font-family: 'Montserrat', sans-serif;
+  }
+  
+  /* Mengatur tampilan untuk layar dengan lebar maksimal 960px, 
+     mengubah arah flexbox menjadi kolom dan teks menjadi rata tengah */
+  @media (max-width: 960px) {
+    .custom-box {
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+  
+  /* Mengatur kontainer konten dengan flexbox kolom, 
+     elemen disejajarkan di awal secara horizontal, 
+     memberi jarak antar elemen sebesar 16px, 
+     mengatur lebar maksimal kontainer dan memberi padding kiri */
+  .content-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    max-width: 600px;
+    padding-left: 64px;
+  }
+  
+  /* Mengatur tampilan untuk layar dengan lebar maksimal 960px, 
+     elemen disejajarkan di tengah secara horizontal, 
+     menghapus padding kiri dan mengatur teks menjadi rata tengah */
+  @media (max-width: 960px) {
+    .content-container {
+      align-items: center;
+      padding-left: 0;
+      text-align: center;
+    }
+  }
+  
+  /* Mengatur kontainer gambar dengan flexbox, 
+     elemen gambar disejajarkan di awal secara horizontal dan di akhir secara vertikal */
+  .image-container {
+    flex: 1;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-end;
+  }
+  
+  /* Mengatur tampilan untuk layar dengan lebar maksimal 960px, 
+     elemen gambar disejajarkan di tengah secara horizontal, 
+     memberi margin atas dan elemen gambar disejajarkan di tengah secara vertikal */
+  @media (max-width: 960px) {
+    .image-container {
+      justify-content: center;
+      margin-top: 16px;
+      align-items: center;
+    }
+  }
+  
+  /* Mengatur tombol dengan margin atas, padding, ukuran font, dan transformasi teks, 
+     mengatur radius border, warna background dengan gradasi, warna teks, 
+     bayangan kotak, dan transisi untuk background dan transformasi */
+  .styled-button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    text-transform: capitalize;
+    border-radius: 50px; /* Mengubah radius border untuk membuat sisi tombol bulat */
+    background: linear-gradient(to right, #FF6F61, #FFC1A1);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(102, 64, 51, 0.4);
+    transition: background 0.3s ease, transform 0.3s ease;
+  }
+  
+  /* Mengatur tampilan saat tombol di-hover, 
+     mengubah background menjadi gradasi, warna teks menjadi putih, 
+     dan menggeser tombol sedikit ke atas */
+  .styled-button:hover {
+    background: linear-gradient(to right, #FFC1A1, #FF6F61);
+    color: white;
+    transform: translateY(-3px);
+  }
+  
+  /* Mengatur gambar header dengan lebar 90%, tinggi otomatis, 
+     gambar diatur agar sesuai dengan kontainer tanpa terpotong, 
+     memberi margin kiri negatif, dan menambahkan margin atas untuk menggeser gambar ke bawah */
+  .header-image {
+    width: 90%;
+    height: auto;
+    object-fit: cover;
+    margin-left: 9%;
+    margin-top: 20px; /* Menambahkan margin atas untuk menggeser gambar ke bawah */
+  }
+  
+  /* Mengatur gaya judul header dengan ketebalan font yang sangat besar, 
+     warna teks putih, dan ukuran font yang sangat besar */
+  .header-title {
+    font-weight: 90000 !important;
+    color: #FFFFFF !important;
+    font-size: 7rem !important;
+  }
+  
+  /* Mengatur deskripsi header dengan line-height dan warna teks putih */
+  .header-description {
+    line-height: 1.6;
+    color: #FFFFFF !important;
+  }
+  
+  /* Mengatur teks menjadi rata kiri kanan */
+  .justify-text {
+    text-align: justify;
+  }
+  
+  /* Mengatur kontainer teks dengan lebar 100%, 
+     lebar maksimal 600px, margin auto, dan teks rata kiri kanan */
+  .text-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: justify;
+  }
+  
+  /* Menggeser teks deskripsi lebih ke kiri */
+  .description-text {
+    margin-left: 10px;
+  }
+  

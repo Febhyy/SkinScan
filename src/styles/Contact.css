@@ -1,0 +1,58 @@
+.contact-page {
+  display: flex;
+  justify-content: center;
+  padding: 32px;
+  background-color: #f9f9f9;
+}
+
+.contact-content {
+  display: flex;
+  width: 100%;
+  max-width: 1200px; /* Perluas lebar maksimum untuk ruang logo */
+  background-color: #fff; /* warna latar belakang kontainer */
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.text-content {
+  flex: 3;
+  padding: 20px;
+}
+
+.text-content h1 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px; /* Kurangi margin bawah untuk mengurangi jarak */
+}
+.text-content p {
+  margin: 5px 0;
+}
+
+.text-content a {
+  color: #660c0c;
+  text-decoration: none;
+}
+
+.text-content a:hover {
+  color: #a51c1c;
+}
+
+.text-content .icon {
+  margin-right: 10px;
+  width: 16px; /* Ukuran ikon lebih kecil */
+  height: 16px; /* Menyesuaikan tinggi ikon */
+  vertical-align: middle; /* Menyelaraskan dengan teks */
+}
+
+.logo-content {
+  display: flex;
+  justify-content: center; /* Menyelaraskan logo di tengah secara vertikal */
+  align-items: center;
+  padding: 20px;
+  flex: 2;
+}
+
+.logo-content .skinscan-logo {
+  height: 100%; /* Sesuaikan tinggi logo dengan section about */
+  width: auto;
+}

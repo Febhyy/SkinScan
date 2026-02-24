@@ -1,0 +1,150 @@
+/* Mengatur kontainer utama dengan tampilan flexbox dan pemusatan konten */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+  background-color: #f9f9f9;
+}
+
+/* Mengatur tampilan judul */
+.title {
+  font-weight: bold;
+  color: #FFA500;
+  margin-bottom: 24px;
+}
+
+/* Mengatur kontainer dalam dengan flexbox dan pemusatan konten */
+.inner-container {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  margin-top: 32px;
+}
+
+/* Mengatur tampilan untuk layar dengan lebar maksimal 960px */
+@media (max-width: 960px) {
+  .inner-container {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+}
+
+/* Mengatur kontainer teks dengan animasi fadeInLeft */
+.text-container {
+  flex: 1;
+  padding-right: 64px;
+  margin-bottom: 32px;
+  margin-top: 32px;
+  margin-left: auto;
+  max-width: 600px;
+  opacity: 0;
+  animation: fadeInLeft 1s ease-out forwards;
+}
+
+@media (max-width: 960px) {
+  .text-container {
+    padding-left: 16px;
+    padding-right: 16px;
+    padding-bottom: 32px;
+    margin-left: 0;
+  }
+}
+
+/* Mengatur kontainer gambar dengan animasi fadeInRight */
+.image-container {
+  flex: 1;
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 32px;
+  margin-left: 32px;
+  opacity: 0;
+  animation: fadeInRight 1s ease-out forwards;
+}
+
+@media (max-width: 960px) {
+  .image-container {
+    padding: 16px;
+    margin-top: 32px;
+    margin-left: 0;
+  }
+}
+
+/* Mengatur gambar dengan ukuran maksimal dan margin */
+.image {
+  width: 100%;
+  max-width: 600px; /* Mengatur ukuran maksimal gambar menjadi lebih lebar */
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+}
+
+@media (max-width: 960px) {
+  .image {
+    max-width: 100%;
+  }
+}
+
+/* Mengatur teks indentasi */
+.indent-typography {
+  text-indent: 16px;
+  color: #777;
+  text-align: justify;
+}
+
+/* Mengatur teks dengan rata kanan kiri */
+.typography {
+  color: #777;
+  text-align: justify;
+}
+
+/* Mengatur kontainer anggota tim */
+.team-members-container {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  margin-top: 24px;
+}
+
+/* Mengatur tampilan modal */
+.modal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Mengatur gambar dalam modal */
+.full-image-modal {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Animasi fadeInLeft */
+@keyframes fadeInLeft {
+  0% {
+    opacity: 0;
+    transform: translateX(-100%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Animasi fadeInRight */
+@keyframes fadeInRight {
+  0% {
+    opacity: 0;
+    transform: translateX(100%);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
